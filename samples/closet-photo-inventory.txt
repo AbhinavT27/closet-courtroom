@@ -1,0 +1,26 @@
+# Closet Courtroom inventory, transcribed from samples/closet-photo.png (a made-up closet).
+# "last worn" and "fits" aren't visible in a photo: the owner added those.
+# name | type | color | pattern | formality | warmth | condition | last worn | fits
+white button-down | button-down | white | solid | 3 | 1 | good | last week | fits
+light blue dress shirt | dress shirt | light blue | solid | 4 | 1 | good | 3 months ago | fits
+burgundy crewneck sweater | sweater | burgundy | solid | 3 | 3 | good | 2 weeks ago | fits
+gray hoodie | hoodie | gray | solid | 1 | 3 | good | yesterday | fits
+black t-shirt x3 | t-shirt | black | solid | 2 | 1 | good | this week | fits
+red striped tee | t-shirt | red | striped | 2 | 1 | good | 5 months ago | fits
+band tee | graphic tee | black | graphic | 1 | 1 | [?] | | fits
+gray wool trousers | trousers | gray | solid | 4 | 3 | good | 2 months ago | fits
+black dress pants | trousers | black | solid | 4 | 2 | good | 8 months ago | too small
+dark wash jeans | jeans | denim | solid | 2 | 2 | good | yesterday | fits
+khaki chinos | chinos | beige | solid | 3 | 2 | good | 1 month ago | fits
+plaid mini skirt | skirt | red | plaid | 2 | 1 | good | 2 years ago | fits
+black joggers | joggers | black | solid | 1 | 3 | holes | last week | fits
+navy blazer | blazer | navy | solid | 4 | 2 | good | 14 months ago | fits
+oatmeal cardigan | cardigan | cream | solid | 3 | 2 | pilling | 6 months ago | fits
+black wool coat | wool coat | black | solid | 4 | 4 | good | last week | fits
+denim jacket | denim jacket | denim | solid | 2 | 2 | good | 3 weeks ago | fits
+lime windbreaker | windbreaker | green | solid | 1 | 2 | good | never | fits
+black loafers | loafers | black | solid | 4 | 0 | good | 2 months ago | fits
+white sneakers | sneakers | white | solid | 2 | 0 | good | today | fits
+red high-tops | sneakers | red | solid | 2 | 0 | scuffed | 4 months ago | fits
+gray scarf | scarf | gray | solid | 3 | 1 | good | last month | fits
+navy tie | tie | navy | solid | 5 | 0 | good | 14 months ago | fits

@@ -1,0 +1,29 @@
+{
+ "_about": "Candidate 'missing pieces' closet.py tries. price_band is a rough new-retail range in USD for a basic version, not a live price: always tell the person to check current prices, and that thrift and resale are cheaper.",
+ "staples": [
+  {"name": "white button-down",    "type": "button-down",  "color": "white",    "pattern": "solid", "formality": 3, "warmth": 1, "price_band": "$20-50"},
+  {"name": "light blue dress shirt","type": "dress shirt", "color": "light blue","pattern": "solid", "formality": 4, "warmth": 1, "price_band": "$20-50"},
+  {"name": "white t-shirt",        "type": "t-shirt",      "color": "white",    "pattern": "solid", "formality": 2, "warmth": 1, "price_band": "$8-25"},
+  {"name": "black t-shirt",        "type": "t-shirt",      "color": "black",    "pattern": "solid", "formality": 2, "warmth": 1, "price_band": "$8-25"},
+  {"name": "gray crewneck sweater","type": "sweater",      "color": "gray",     "pattern": "solid", "formality": 3, "warmth": 3, "price_band": "$25-60"},
+  {"name": "navy crewneck sweater","type": "sweater",      "color": "navy",     "pattern": "solid", "formality": 3, "warmth": 3, "price_band": "$25-60"},
+  {"name": "black turtleneck",     "type": "turtleneck",   "color": "black",    "pattern": "solid", "formality": 3, "warmth": 3, "price_band": "$20-50"},
+  {"name": "dark wash jeans",      "type": "jeans",        "color": "denim",    "pattern": "solid", "formality": 2, "warmth": 2, "price_band": "$25-70"},
+  {"name": "black trousers",       "type": "trousers",     "color": "black",    "pattern": "solid", "formality": 4, "warmth": 2, "price_band": "$25-60"},
+  {"name": "gray trousers",        "type": "trousers",     "color": "gray",     "pattern": "solid", "formality": 4, "warmth": 2, "price_band": "$25-60"},
+  {"name": "khaki chinos",         "type": "chinos",       "color": "beige",    "pattern": "solid", "formality": 3, "warmth": 2, "price_band": "$20-50"},
+  {"name": "black skirt",          "type": "skirt",        "color": "black",    "pattern": "solid", "formality": 3, "warmth": 1, "price_band": "$15-40"},
+  {"name": "navy blazer",          "type": "blazer",       "color": "navy",     "pattern": "solid", "formality": 4, "warmth": 2, "price_band": "$40-120"},
+  {"name": "black blazer",         "type": "blazer",       "color": "black",    "pattern": "solid", "formality": 4, "warmth": 2, "price_band": "$40-120"},
+  {"name": "gray cardigan",        "type": "cardigan",     "color": "gray",     "pattern": "solid", "formality": 3, "warmth": 2, "price_band": "$20-50"},
+  {"name": "camel wool coat",      "type": "wool coat",    "color": "camel",    "pattern": "solid", "formality": 4, "warmth": 4, "price_band": "$60-200"},
+  {"name": "beige trench coat",    "type": "trench coat",  "color": "beige",    "pattern": "solid", "formality": 4, "warmth": 3, "price_band": "$50-150"},
+  {"name": "black puffer",         "type": "puffer",       "color": "black",    "pattern": "solid", "formality": 2, "warmth": 5, "price_band": "$50-150"},
+  {"name": "white sneakers",       "type": "sneakers",     "color": "white",    "pattern": "solid", "formality": 2, "warmth": 0, "price_band": "$30-80"},
+  {"name": "black loafers",        "type": "loafers",      "color": "black",    "pattern": "solid", "formality": 4, "warmth": 0, "price_band": "$35-90"},
+  {"name": "brown loafers",        "type": "loafers",      "color": "brown",    "pattern": "solid", "formality": 4, "warmth": 0, "price_band": "$35-90"},
+  {"name": "black ankle boots",    "type": "ankle boots",  "color": "black",    "pattern": "solid", "formality": 3, "warmth": 0, "price_band": "$40-100"},
+  {"name": "brown ankle boots",    "type": "ankle boots",  "color": "brown",    "pattern": "solid", "formality": 3, "warmth": 0, "price_band": "$40-100"},
+  {"name": "black flats",          "type": "flats",        "color": "black",    "pattern": "solid", "formality": 3, "warmth": 0, "price_band": "$20-60"}
+ ]
+}

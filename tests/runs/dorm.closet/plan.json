@@ -1,0 +1,1022 @@
+{
+ "event": {
+  "text": "class",
+  "label": "class",
+  "formality": 2,
+  "formality_name": "casual",
+  "assumed": false,
+  "rules": []
+ },
+ "weather": {
+  "text": "28F snow",
+  "temp_f": 28,
+  "temp_given": "28F",
+  "conditions": [
+   "snowy"
+  ],
+  "warmth_target": [
+   12,
+   14
+  ],
+  "assumed_temp": false
+ },
+ "today": "2026-12-23",
+ "inventory": [
+  {
+   "id": 0,
+   "name": "gray hoodie #1",
+   "type": "hoodie",
+   "slot": "top",
+   "color": "gray",
+   "pattern": "graphic",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [
+    "what it is"
+   ],
+   "line": 3,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B"
+   ],
+   "usable": true
+  },
+  {
+   "id": 1,
+   "name": "gray hoodie #2",
+   "type": "hoodie",
+   "slot": "top",
+   "color": "gray",
+   "pattern": "graphic",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [
+    "what it is"
+   ],
+   "line": 3,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 2,
+   "name": "gray hoodie #3",
+   "type": "hoodie",
+   "slot": "top",
+   "color": "gray",
+   "pattern": "graphic",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [
+    "what it is"
+   ],
+   "line": 3,
+   "verdict": "donate",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 3,
+   "name": "navy quarter-zip",
+   "type": "quarter-zip",
+   "slot": "top",
+   "color": "navy",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 4,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 4,
+   "name": "cream cable-knit sweater",
+   "type": "sweater",
+   "slot": "top",
+   "color": "cream",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 3,
+   "condition": "repair",
+   "condition_note": "pilling",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 5,
+   "verdict": "repair",
+   "used_in": [],
+   "usable": false
+  },
+  {
+   "id": 5,
+   "name": "black turtleneck",
+   "type": "turtleneck",
+   "slot": "top",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 6,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 6,
+   "name": "flannel shirt",
+   "type": "flannel",
+   "slot": "top",
+   "color": "red",
+   "pattern": "plaid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": 0,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 7,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 7,
+   "name": "white long sleeve tee",
+   "type": "long-sleeve tee",
+   "slot": "top",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 8,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 8,
+   "name": "green graphic tee",
+   "type": "graphic tee",
+   "slot": "top",
+   "color": "green",
+   "pattern": "graphic",
+   "formality": 1,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": 27,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 9,
+   "verdict": "donate",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 9,
+   "name": "dark wash jeans",
+   "type": "jeans",
+   "slot": "bottom",
+   "color": "denim",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 11,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 10,
+   "name": "black jeans",
+   "type": "jeans",
+   "slot": "bottom",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "no",
+   "uncertain": [],
+   "line": 12,
+   "verdict": "donate",
+   "used_in": [],
+   "usable": false
+  },
+  {
+   "id": 11,
+   "name": "gray joggers #1",
+   "type": "joggers",
+   "slot": "bottom",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 13,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B",
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 12,
+   "name": "gray joggers #2",
+   "type": "joggers",
+   "slot": "bottom",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 13,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 13,
+   "name": "olive cargo pants",
+   "type": "cargo pants",
+   "slot": "bottom",
+   "color": "olive",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 14,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 14,
+   "name": "charcoal suit (jacket)",
+   "type": "suit jacket",
+   "slot": "mid",
+   "color": "charcoal",
+   "pattern": "solid",
+   "formality": 5,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": 13,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 15,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 15,
+   "name": "charcoal suit (pants)",
+   "type": "trousers",
+   "slot": "bottom",
+   "color": "charcoal",
+   "pattern": "solid",
+   "formality": 5,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": 13,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 15,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 16,
+   "name": "black puffer jacket",
+   "type": "puffer",
+   "slot": "outer",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 5,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 17,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 17,
+   "name": "olive bomber jacket",
+   "type": "bomber jacket",
+   "slot": "outer",
+   "color": "olive",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 18,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 18,
+   "name": "tan corduroy jacket",
+   "type": "jacket",
+   "slot": "outer",
+   "color": "beige",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [
+    "what it is"
+   ],
+   "line": 19,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 19,
+   "name": "navy fleece",
+   "type": "fleece",
+   "slot": "mid",
+   "color": "navy",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 20,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 20,
+   "name": "white sneakers",
+   "type": "sneakers",
+   "slot": "shoes",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 0,
+   "condition": "repair",
+   "condition_note": "scuffed",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 22,
+   "verdict": "repair",
+   "used_in": [],
+   "usable": false
+  },
+  {
+   "id": 21,
+   "name": "brown chelsea boots",
+   "type": "ankle boots",
+   "slot": "shoes",
+   "color": "brown",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 23,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B",
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 22,
+   "name": "black snow boots",
+   "type": "rain boots",
+   "slot": "shoes",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 24,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 23,
+   "name": "shower slides",
+   "type": "sandals",
+   "slot": "shoes",
+   "color": "unknown",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 25,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 24,
+   "name": "black beanie",
+   "type": "beanie",
+   "slot": "accessory",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 27,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 25,
+   "name": "gray scarf",
+   "type": "scarf",
+   "slot": "accessory",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 28,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C",
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 26,
+   "name": "mystery sweater",
+   "type": "sweater",
+   "slot": "top",
+   "color": "blue",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [
+    "color",
+    "what it is"
+   ],
+   "line": 29,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit C"
+   ],
+   "usable": true
+  }
+ ],
+ "outfits": [
+  {
+   "label": "Exhibit A",
+   "score": 100,
+   "items": [
+    "black turtleneck",
+    "dark wash jeans",
+    "navy quarter-zip",
+    "black puffer jacket",
+    "black snow boots"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "black turtleneck",
+    "bottom": "dark wash jeans",
+    "layer": "navy quarter-zip",
+    "outer layer": "black puffer jacket",
+    "shoes": "black snow boots"
+   },
+   "warmth_total": 13,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a class (target 2)",
+    "warmth 13 for 28F, snowy (target 12-14): keep the black puffer jacket on outside",
+    "all neutrals, nothing can clash",
+    "the black snow boots can handle snow"
+   ]
+  },
+  {
+   "label": "Exhibit B",
+   "score": 100,
+   "items": [
+    "black turtleneck",
+    "gray joggers #1",
+    "gray hoodie #1",
+    "black puffer jacket",
+    "brown chelsea boots"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "black turtleneck",
+    "bottom": "gray joggers #1",
+    "layer": "gray hoodie #1",
+    "outer layer": "black puffer jacket",
+    "shoes": "brown chelsea boots"
+   },
+   "warmth_total": 14,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a class (target 2)",
+    "warmth 14 for 28F, snowy (target 12-14): keep the black puffer jacket on outside",
+    "neutrals with one accent (gray hoodie #1)",
+    "the brown chelsea boots can handle snow"
+   ]
+  },
+  {
+   "label": "Exhibit C",
+   "score": 100,
+   "items": [
+    "black turtleneck",
+    "gray joggers #1",
+    "mystery sweater",
+    "olive bomber jacket",
+    "black snow boots"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "black turtleneck",
+    "bottom": "gray joggers #1",
+    "layer": "mystery sweater",
+    "outer layer": "olive bomber jacket",
+    "shoes": "black snow boots"
+   },
+   "warmth_total": 12,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a class (target 2)",
+    "warmth 12 for 28F, snowy (target 12-14): keep the olive bomber jacket on outside",
+    "neutrals with one accent (mystery sweater)",
+    "the black snow boots can handle snow"
+   ]
+  },
+  {
+   "label": "Exhibit D",
+   "score": 100,
+   "items": [
+    "flannel shirt",
+    "dark wash jeans",
+    "navy fleece",
+    "black puffer jacket",
+    "brown chelsea boots"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "flannel shirt",
+    "bottom": "dark wash jeans",
+    "layer": "navy fleece",
+    "outer layer": "black puffer jacket",
+    "shoes": "brown chelsea boots"
+   },
+   "warmth_total": 12,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a class (target 2)",
+    "warmth 12 for 28F, snowy (target 12-14): keep the black puffer jacket on outside",
+    "neutrals with one accent (flannel shirt)",
+    "the brown chelsea boots can handle snow"
+   ]
+  },
+  {
+   "label": "Exhibit E",
+   "score": 100,
+   "items": [
+    "white long sleeve tee",
+    "gray joggers #2",
+    "navy quarter-zip",
+    "black puffer jacket",
+    "brown chelsea boots"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "white long sleeve tee",
+    "bottom": "gray joggers #2",
+    "layer": "navy quarter-zip",
+    "outer layer": "black puffer jacket",
+    "shoes": "brown chelsea boots"
+   },
+   "warmth_total": 13,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a class (target 2)",
+    "warmth 13 for 28F, snowy (target 12-14): keep the black puffer jacket on outside",
+    "all neutrals, nothing can clash",
+    "the brown chelsea boots can handle snow"
+   ]
+  }
+ ],
+ "fewer_reason": null,
+ "candidates_scored": 2400,
+ "verdicts": [
+  {
+   "item": "gray hoodie #1",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray hoodie #2",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray hoodie #3",
+   "verdict": "donate",
+   "reasons": [
+    "duplicate: 3 alike (gray hoodie #1, gray hoodie #2, gray hoodie #3), keeping the best 2"
+   ],
+   "probation": false
+  },
+  {
+   "item": "navy quarter-zip",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "cream cable-knit sweater",
+   "verdict": "repair",
+   "reasons": [
+    "pilling: worth fixing"
+   ],
+   "probation": false
+  },
+  {
+   "item": "black turtleneck",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "flannel shirt",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "white long sleeve tee",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "green graphic tee",
+   "verdict": "donate",
+   "reasons": [
+    "not worn in 27 months"
+   ],
+   "probation": false
+  },
+  {
+   "item": "dark wash jeans",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black jeans",
+   "verdict": "donate",
+   "reasons": [
+    "doesn't fit"
+   ],
+   "probation": false
+  },
+  {
+   "item": "gray joggers #1",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray joggers #2",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "olive cargo pants",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "charcoal suit (jacket)",
+   "verdict": "keep",
+   "reasons": [
+    "not worn in 13 months, but formalwear gets a pass: it waits for the right event"
+   ],
+   "probation": false
+  },
+  {
+   "item": "charcoal suit (pants)",
+   "verdict": "keep",
+   "reasons": [
+    "not worn in 13 months, but formalwear gets a pass: it waits for the right event"
+   ],
+   "probation": false
+  },
+  {
+   "item": "black puffer jacket",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "olive bomber jacket",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "tan corduroy jacket",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "navy fleece",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "white sneakers",
+   "verdict": "repair",
+   "reasons": [
+    "scuffed: worth fixing"
+   ],
+   "probation": false
+  },
+  {
+   "item": "brown chelsea boots",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black snow boots",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "shower slides",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black beanie",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray scarf",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "mystery sweater",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  }
+ ],
+ "counts": {
+  "keep": 22,
+  "donate": 3,
+  "repair": 2,
+  "probation": 0
+ },
+ "missing_piece": {
+  "name": "black ankle boots",
+  "type": "ankle boots",
+  "color": "black",
+  "unlocks": 8,
+  "good_now": 29,
+  "good_with": 37,
+  "new_combinations": 338,
+  "general_unlocks": 1263,
+  "rescues": [],
+  "rescues_ids": [],
+  "replaces": [],
+  "price_band": "$40-100",
+  "price_note": "rough new-retail band, not a live price: check current prices, and thrift or resale first",
+  "why": "adds 8 new class outfits scoring 75+ that don't repeat each other",
+  "runner_up": {
+   "name": "camel wool coat",
+   "unlocks": 8
+  }
+ },
+ "notes": [
+  "Skipped line 1 ('DORM CLOSET (winter) - typed from two ph'): no clothing word in it.",
+  "Line 3: didn't understand 'can't tell which' for gray hoodie; ignored it.",
+  "Split 'charcoal suit' into its jacket and pants so they can be worn separately too.",
+  "No color given for shower slides; treated as neutral.",
+  "Not sure about the gray hoodie #1 (what it is): marked [?], so no verdict leans on it.",
+  "Not sure about the gray hoodie #2 (what it is): marked [?], so no verdict leans on it.",
+  "Not sure about the gray hoodie #3 (what it is): marked [?], so no verdict leans on it.",
+  "Not sure about the tan corduroy jacket (what it is): marked [?], so no verdict leans on it.",
+  "Not sure about the mystery sweater (color, what it is): marked [?], so no verdict leans on it."
+ ],
+ "rules": {
+  "good": 75,
+  "min_score": 50,
+  "max_shared": 2,
+  "stale_months": 12
+ }
+}

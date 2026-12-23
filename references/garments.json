@@ -1,0 +1,1257 @@
+{
+ "_about": "Garment types, colors and patterns closet.py understands. slot: top | bottom | onepiece | mid | outer | shoes | accessory. formality 1-5 (1 lounge/gym, 2 casual, 3 smart casual, 4 business, 5 formal). warmth 1-5. base=true tops can go under a mid layer; also_mid=true tops can be worn as a mid layer over a base top. wet_ok shoes handle rain/snow; rain/windproof outer layers handle rain/wind.",
+ "types": {
+  "t-shirt": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "t-shirt",
+    "t shirt",
+    "tshirt",
+    "tee",
+    "crew neck tee",
+    "v-neck",
+    "v neck"
+   ]
+  },
+  "graphic tee": {
+   "slot": "top",
+   "formality": 1,
+   "warmth": 1,
+   "base": true,
+   "pattern": "graphic",
+   "aliases": [
+    "graphic tee",
+    "graphic t-shirt",
+    "band tee",
+    "band t-shirt"
+   ]
+  },
+  "long-sleeve tee": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 2,
+   "base": true,
+   "aliases": [
+    "long-sleeve tee",
+    "long sleeve tee",
+    "long-sleeve t-shirt",
+    "long sleeve shirt",
+    "long-sleeve shirt"
+   ]
+  },
+  "tank top": {
+   "slot": "top",
+   "formality": 1,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "tank top",
+    "tank",
+    "camisole",
+    "cami"
+   ]
+  },
+  "crop top": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "crop top",
+    "cropped tee"
+   ]
+  },
+  "henley": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 2,
+   "base": true,
+   "aliases": [
+    "henley"
+   ]
+  },
+  "polo": {
+   "slot": "top",
+   "formality": 3,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "polo",
+    "polo shirt"
+   ]
+  },
+  "button-down": {
+   "slot": "top",
+   "formality": 3,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "button-down",
+    "button down",
+    "button-up",
+    "button up",
+    "oxford shirt",
+    "shirt",
+    "denim shirt",
+    "linen shirt",
+    "chambray shirt"
+   ]
+  },
+  "dress shirt": {
+   "slot": "top",
+   "formality": 4,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "dress shirt",
+    "collared shirt"
+   ]
+  },
+  "blouse": {
+   "slot": "top",
+   "formality": 3,
+   "warmth": 1,
+   "base": true,
+   "aliases": [
+    "blouse",
+    "silk top",
+    "shell top"
+   ]
+  },
+  "turtleneck": {
+   "slot": "top",
+   "formality": 3,
+   "warmth": 3,
+   "base": true,
+   "aliases": [
+    "turtleneck",
+    "turtle neck",
+    "mock neck"
+   ]
+  },
+  "flannel": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 2,
+   "base": true,
+   "also_mid": true,
+   "pattern": "plaid",
+   "aliases": [
+    "flannel",
+    "flannel shirt",
+    "overshirt",
+    "shacket"
+   ]
+  },
+  "sweater": {
+   "slot": "top",
+   "formality": 3,
+   "warmth": 3,
+   "also_mid": true,
+   "aliases": [
+    "sweater",
+    "crewneck sweater",
+    "crew neck sweater",
+    "v-neck sweater",
+    "jumper",
+    "pullover",
+    "knit sweater",
+    "cable knit",
+    "cable-knit sweater"
+   ]
+  },
+  "quarter-zip": {
+   "slot": "top",
+   "formality": 2,
+   "warmth": 3,
+   "also_mid": true,
+   "aliases": [
+    "quarter-zip",
+    "quarter zip",
+    "half-zip",
+    "half zip"
+   ]
+  },
+  "sweatshirt": {
+   "slot": "top",
+   "formality": 1,
+   "warmth": 3,
+   "also_mid": true,
+   "aliases": [
+    "sweatshirt",
+    "crewneck sweatshirt",
+    "crewneck"
+   ]
+  },
+  "hoodie": {
+   "slot": "top",
+   "formality": 1,
+   "warmth": 3,
+   "also_mid": true,
+   "aliases": [
+    "hoodie",
+    "hoody",
+    "zip hoodie",
+    "zip-up hoodie",
+    "hooded sweatshirt"
+   ]
+  },
+  "jeans": {
+   "slot": "bottom",
+   "formality": 2,
+   "warmth": 2,
+   "default_color": "denim",
+   "aliases": [
+    "jeans",
+    "denim jeans",
+    "skinny jeans",
+    "straight jeans",
+    "mom jeans",
+    "ripped jeans",
+    "wide-leg jeans",
+    "bootcut jeans"
+   ]
+  },
+  "chinos": {
+   "slot": "bottom",
+   "formality": 3,
+   "warmth": 2,
+   "aliases": [
+    "chinos",
+    "chino",
+    "khakis",
+    "chino pants",
+    "slim fit chinos"
+   ]
+  },
+  "trousers": {
+   "slot": "bottom",
+   "formality": 4,
+   "warmth": 2,
+   "aliases": [
+    "trousers",
+    "dress pants",
+    "slacks",
+    "wool trousers",
+    "tailored pants",
+    "suit pants",
+    "suit trousers",
+    "work pants"
+   ]
+  },
+  "pants": {
+   "slot": "bottom",
+   "formality": 3,
+   "warmth": 2,
+   "aliases": [
+    "pants",
+    "wide-leg pants",
+    "wide leg pants",
+    "linen pants"
+   ]
+  },
+  "corduroys": {
+   "slot": "bottom",
+   "formality": 3,
+   "warmth": 3,
+   "aliases": [
+    "corduroys",
+    "corduroy pants",
+    "cords"
+   ]
+  },
+  "cargo pants": {
+   "slot": "bottom",
+   "formality": 2,
+   "warmth": 2,
+   "aliases": [
+    "cargo pants",
+    "cargos"
+   ]
+  },
+  "joggers": {
+   "slot": "bottom",
+   "formality": 1,
+   "warmth": 3,
+   "aliases": [
+    "joggers",
+    "sweatpants",
+    "sweats",
+    "track pants"
+   ]
+  },
+  "leggings": {
+   "slot": "bottom",
+   "formality": 1,
+   "warmth": 2,
+   "aliases": [
+    "leggings",
+    "yoga pants"
+   ]
+  },
+  "shorts": {
+   "slot": "bottom",
+   "formality": 1,
+   "warmth": 1,
+   "aliases": [
+    "shorts",
+    "denim shorts",
+    "athletic shorts",
+    "gym shorts"
+   ]
+  },
+  "skirt": {
+   "slot": "bottom",
+   "formality": 3,
+   "warmth": 1,
+   "aliases": [
+    "skirt",
+    "midi skirt",
+    "mini skirt",
+    "maxi skirt",
+    "pleated skirt",
+    "denim skirt",
+    "a-line skirt",
+    "pencil skirt"
+   ]
+  },
+  "dress": {
+   "slot": "onepiece",
+   "formality": 3,
+   "warmth": 1,
+   "aliases": [
+    "dress",
+    "midi dress",
+    "wrap dress",
+    "shirt dress",
+    "slip dress",
+    "maxi dress"
+   ]
+  },
+  "sundress": {
+   "slot": "onepiece",
+   "formality": 2,
+   "warmth": 1,
+   "aliases": [
+    "sundress",
+    "sun dress",
+    "t-shirt dress"
+   ]
+  },
+  "sweater dress": {
+   "slot": "onepiece",
+   "formality": 3,
+   "warmth": 3,
+   "aliases": [
+    "sweater dress",
+    "knit dress"
+   ]
+  },
+  "cocktail dress": {
+   "slot": "onepiece",
+   "formality": 4,
+   "warmth": 1,
+   "aliases": [
+    "cocktail dress",
+    "little black dress",
+    "sheath dress"
+   ]
+  },
+  "gown": {
+   "slot": "onepiece",
+   "formality": 5,
+   "warmth": 1,
+   "aliases": [
+    "gown",
+    "evening gown",
+    "formal dress"
+   ]
+  },
+  "jumpsuit": {
+   "slot": "onepiece",
+   "formality": 3,
+   "warmth": 2,
+   "aliases": [
+    "jumpsuit",
+    "romper",
+    "overalls"
+   ]
+  },
+  "blazer": {
+   "slot": "mid",
+   "formality": 4,
+   "warmth": 2,
+   "aliases": [
+    "blazer",
+    "sport coat",
+    "sports coat",
+    "sport jacket"
+   ]
+  },
+  "suit jacket": {
+   "slot": "mid",
+   "formality": 5,
+   "warmth": 2,
+   "aliases": [
+    "suit jacket",
+    "suit coat",
+    "tuxedo jacket"
+   ]
+  },
+  "cardigan": {
+   "slot": "mid",
+   "formality": 3,
+   "warmth": 2,
+   "aliases": [
+    "cardigan",
+    "cardi"
+   ]
+  },
+  "fleece": {
+   "slot": "mid",
+   "formality": 1,
+   "warmth": 3,
+   "aliases": [
+    "fleece",
+    "fleece jacket",
+    "fleece pullover"
+   ]
+  },
+  "vest": {
+   "slot": "mid",
+   "formality": 3,
+   "warmth": 2,
+   "aliases": [
+    "vest",
+    "sweater vest",
+    "waistcoat"
+   ]
+  },
+  "jacket": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 2,
+   "windproof": true,
+   "aliases": [
+    "jacket",
+    "shell jacket"
+   ]
+  },
+  "denim jacket": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 2,
+   "default_color": "denim",
+   "aliases": [
+    "denim jacket",
+    "jean jacket",
+    "trucker jacket"
+   ]
+  },
+  "leather jacket": {
+   "slot": "outer",
+   "formality": 3,
+   "warmth": 3,
+   "windproof": true,
+   "aliases": [
+    "leather jacket",
+    "moto jacket",
+    "biker jacket",
+    "faux leather jacket"
+   ]
+  },
+  "bomber jacket": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 3,
+   "windproof": true,
+   "aliases": [
+    "bomber jacket",
+    "bomber"
+   ]
+  },
+  "windbreaker": {
+   "slot": "outer",
+   "formality": 1,
+   "warmth": 2,
+   "windproof": true,
+   "aliases": [
+    "windbreaker",
+    "anorak"
+   ]
+  },
+  "raincoat": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 2,
+   "windproof": true,
+   "rain": true,
+   "aliases": [
+    "raincoat",
+    "rain coat",
+    "rain jacket",
+    "rain shell"
+   ]
+  },
+  "trench coat": {
+   "slot": "outer",
+   "formality": 4,
+   "warmth": 3,
+   "windproof": true,
+   "rain": true,
+   "aliases": [
+    "trench coat",
+    "trench"
+   ]
+  },
+  "coat": {
+   "slot": "outer",
+   "formality": 3,
+   "warmth": 4,
+   "windproof": true,
+   "aliases": [
+    "coat",
+    "winter coat"
+   ]
+  },
+  "wool coat": {
+   "slot": "outer",
+   "formality": 4,
+   "warmth": 4,
+   "windproof": true,
+   "aliases": [
+    "wool coat",
+    "overcoat",
+    "peacoat",
+    "pea coat",
+    "topcoat",
+    "camel coat",
+    "long coat"
+   ]
+  },
+  "puffer": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 5,
+   "windproof": true,
+   "aliases": [
+    "puffer",
+    "puffer jacket",
+    "puffer coat",
+    "down jacket",
+    "down coat",
+    "puffy jacket"
+   ]
+  },
+  "parka": {
+   "slot": "outer",
+   "formality": 2,
+   "warmth": 5,
+   "windproof": true,
+   "rain": true,
+   "aliases": [
+    "parka",
+    "ski jacket"
+   ]
+  },
+  "sneakers": {
+   "slot": "shoes",
+   "formality": 2,
+   "warmth": 0,
+   "aliases": [
+    "sneakers",
+    "sneaker",
+    "trainers",
+    "tennis shoes",
+    "canvas sneakers",
+    "high-tops",
+    "high tops",
+    "low-tops",
+    "skate shoes"
+   ]
+  },
+  "running shoes": {
+   "slot": "shoes",
+   "formality": 1,
+   "warmth": 0,
+   "aliases": [
+    "running shoes",
+    "runners",
+    "gym shoes",
+    "athletic shoes"
+   ]
+  },
+  "loafers": {
+   "slot": "shoes",
+   "formality": 4,
+   "warmth": 0,
+   "aliases": [
+    "loafers",
+    "loafer",
+    "penny loafers",
+    "boat shoes"
+   ]
+  },
+  "dress shoes": {
+   "slot": "shoes",
+   "formality": 5,
+   "warmth": 0,
+   "aliases": [
+    "dress shoes",
+    "oxfords",
+    "oxford shoes",
+    "derbies",
+    "derby shoes",
+    "brogues",
+    "monk straps"
+   ]
+  },
+  "ankle boots": {
+   "slot": "shoes",
+   "formality": 3,
+   "warmth": 0,
+   "wet_ok": true,
+   "aliases": [
+    "ankle boots",
+    "chelsea boots",
+    "booties",
+    "chukka boots",
+    "chukkas",
+    "desert boots"
+   ]
+  },
+  "boots": {
+   "slot": "shoes",
+   "formality": 2,
+   "warmth": 0,
+   "wet_ok": true,
+   "aliases": [
+    "boots",
+    "combat boots",
+    "work boots",
+    "knee boots",
+    "knee-high boots",
+    "cowboy boots"
+   ]
+  },
+  "rain boots": {
+   "slot": "shoes",
+   "formality": 1,
+   "warmth": 0,
+   "wet_ok": true,
+   "aliases": [
+    "rain boots",
+    "rainboots",
+    "wellies",
+    "galoshes",
+    "snow boots",
+    "hiking boots",
+    "duck boots"
+   ]
+  },
+  "flats": {
+   "slot": "shoes",
+   "formality": 3,
+   "warmth": 0,
+   "aliases": [
+    "flats",
+    "ballet flats",
+    "mary janes"
+   ]
+  },
+  "heels": {
+   "slot": "shoes",
+   "formality": 4,
+   "warmth": 0,
+   "aliases": [
+    "heels",
+    "pumps",
+    "kitten heels",
+    "block heels",
+    "stilettos",
+    "wedges"
+   ]
+  },
+  "sandals": {
+   "slot": "shoes",
+   "formality": 1,
+   "warmth": 0,
+   "aliases": [
+    "sandals",
+    "slides",
+    "flip flops",
+    "flip-flops",
+    "crocs"
+   ]
+  },
+  "mules": {
+   "slot": "shoes",
+   "formality": 3,
+   "warmth": 0,
+   "aliases": [
+    "mules",
+    "clogs"
+   ]
+  },
+  "shoes": {
+   "slot": "shoes",
+   "formality": 3,
+   "warmth": 0,
+   "aliases": [
+    "shoes"
+   ]
+  },
+  "scarf": {
+   "slot": "accessory",
+   "formality": 3,
+   "warmth": 1,
+   "kind": "warm",
+   "aliases": [
+    "scarf"
+   ]
+  },
+  "beanie": {
+   "slot": "accessory",
+   "formality": 1,
+   "warmth": 1,
+   "kind": "warm",
+   "aliases": [
+    "beanie",
+    "knit hat",
+    "toque"
+   ]
+  },
+  "gloves": {
+   "slot": "accessory",
+   "formality": 2,
+   "warmth": 1,
+   "kind": "warm",
+   "aliases": [
+    "gloves",
+    "mittens"
+   ]
+  },
+  "tie": {
+   "slot": "accessory",
+   "formality": 5,
+   "warmth": 0,
+   "kind": "tie",
+   "aliases": [
+    "tie",
+    "necktie",
+    "bow tie"
+   ]
+  },
+  "belt": {
+   "slot": "accessory",
+   "formality": 3,
+   "warmth": 0,
+   "kind": "other",
+   "aliases": [
+    "belt"
+   ]
+  },
+  "hat": {
+   "slot": "accessory",
+   "formality": 2,
+   "warmth": 0,
+   "kind": "other",
+   "aliases": [
+    "hat",
+    "cap",
+    "baseball cap",
+    "bucket hat"
+   ]
+  },
+  "bag": {
+   "slot": "accessory",
+   "formality": 3,
+   "warmth": 0,
+   "kind": "other",
+   "aliases": [
+    "bag",
+    "tote",
+    "tote bag",
+    "backpack",
+    "purse",
+    "crossbody",
+    "handbag"
+   ]
+  },
+  "tights": {
+   "slot": "accessory",
+   "formality": 3,
+   "warmth": 1,
+   "kind": "warm",
+   "aliases": [
+    "tights",
+    "stockings",
+    "leg warmers"
+   ]
+  }
+ },
+ "generic_words": {
+  "shirt": [
+   "button-down",
+   "dress shirt",
+   "flannel",
+   "polo",
+   "t-shirt",
+   "long-sleeve tee",
+   "graphic tee",
+   "henley",
+   "blouse"
+  ],
+  "top": [
+   "t-shirt",
+   "graphic tee",
+   "long-sleeve tee",
+   "tank top",
+   "crop top",
+   "henley",
+   "polo",
+   "button-down",
+   "dress shirt",
+   "blouse",
+   "turtleneck",
+   "flannel",
+   "sweater",
+   "quarter-zip",
+   "sweatshirt",
+   "hoodie"
+  ],
+  "pants": [
+   "jeans",
+   "chinos",
+   "trousers",
+   "pants",
+   "corduroys",
+   "cargo pants",
+   "joggers",
+   "leggings"
+  ],
+  "jacket": [
+   "jacket",
+   "denim jacket",
+   "leather jacket",
+   "bomber jacket",
+   "windbreaker",
+   "raincoat",
+   "puffer",
+   "parka",
+   "blazer",
+   "suit jacket",
+   "fleece"
+  ],
+  "coat": [
+   "coat",
+   "wool coat",
+   "trench coat",
+   "raincoat",
+   "puffer",
+   "parka"
+  ],
+  "boots": [
+   "ankle boots",
+   "boots",
+   "rain boots"
+  ],
+  "shoes": [
+   "sneakers",
+   "running shoes",
+   "loafers",
+   "dress shoes",
+   "ankle boots",
+   "boots",
+   "rain boots",
+   "flats",
+   "heels",
+   "sandals",
+   "mules",
+   "shoes"
+  ]
+ },
+ "colors": {
+  "black": {
+   "family": "black",
+   "tone": "neutral",
+   "aliases": [
+    "black",
+    "jet black"
+   ]
+  },
+  "white": {
+   "family": "white",
+   "tone": "neutral",
+   "aliases": [
+    "white",
+    "off-white",
+    "off white",
+    "optic white"
+   ]
+  },
+  "cream": {
+   "family": "white",
+   "tone": "neutral",
+   "aliases": [
+    "cream",
+    "ivory",
+    "ecru",
+    "oatmeal"
+   ]
+  },
+  "gray": {
+   "family": "gray",
+   "tone": "neutral",
+   "aliases": [
+    "gray",
+    "grey",
+    "heather gray",
+    "heather grey",
+    "light gray",
+    "light grey",
+    "silver"
+   ]
+  },
+  "charcoal": {
+   "family": "gray",
+   "tone": "neutral",
+   "aliases": [
+    "charcoal",
+    "dark gray",
+    "dark grey",
+    "slate"
+   ]
+  },
+  "navy": {
+   "family": "navy",
+   "tone": "neutral",
+   "aliases": [
+    "navy",
+    "navy blue",
+    "midnight blue",
+    "dark blue"
+   ]
+  },
+  "denim": {
+   "family": "denim",
+   "tone": "neutral",
+   "aliases": [
+    "denim",
+    "dark wash",
+    "dark-wash",
+    "medium wash",
+    "medium-wash",
+    "light wash",
+    "light-wash",
+    "indigo",
+    "chambray",
+    "washed blue"
+   ]
+  },
+  "beige": {
+   "family": "beige",
+   "tone": "neutral",
+   "aliases": [
+    "beige",
+    "tan",
+    "khaki",
+    "sand",
+    "stone",
+    "taupe",
+    "nude"
+   ]
+  },
+  "camel": {
+   "family": "brown",
+   "tone": "neutral",
+   "aliases": [
+    "camel",
+    "cognac",
+    "caramel"
+   ]
+  },
+  "brown": {
+   "family": "brown",
+   "tone": "neutral",
+   "aliases": [
+    "brown",
+    "chocolate",
+    "dark brown",
+    "mocha"
+   ]
+  },
+  "olive": {
+   "family": "olive",
+   "tone": "neutral",
+   "aliases": [
+    "olive",
+    "army green",
+    "khaki green"
+   ]
+  },
+  "light blue": {
+   "family": "blue",
+   "tone": "soft",
+   "aliases": [
+    "light blue",
+    "sky blue",
+    "baby blue",
+    "pale blue",
+    "powder blue"
+   ]
+  },
+  "blue": {
+   "family": "blue",
+   "tone": "loud",
+   "aliases": [
+    "blue",
+    "royal blue",
+    "cobalt",
+    "bright blue",
+    "electric blue"
+   ]
+  },
+  "teal": {
+   "family": "teal",
+   "tone": "loud",
+   "aliases": [
+    "teal",
+    "turquoise",
+    "aqua"
+   ]
+  },
+  "sage": {
+   "family": "green",
+   "tone": "soft",
+   "aliases": [
+    "sage",
+    "mint",
+    "seafoam",
+    "pale green"
+   ]
+  },
+  "green": {
+   "family": "green",
+   "tone": "loud",
+   "aliases": [
+    "green",
+    "kelly green",
+    "emerald",
+    "forest green",
+    "bright green",
+    "lime"
+   ]
+  },
+  "burgundy": {
+   "family": "red",
+   "tone": "soft",
+   "aliases": [
+    "burgundy",
+    "maroon",
+    "wine",
+    "oxblood",
+    "plum"
+   ]
+  },
+  "red": {
+   "family": "red",
+   "tone": "loud",
+   "aliases": [
+    "red",
+    "bright red",
+    "scarlet",
+    "cherry",
+    "crimson"
+   ]
+  },
+  "blush": {
+   "family": "pink",
+   "tone": "soft",
+   "aliases": [
+    "blush",
+    "pale pink",
+    "light pink",
+    "dusty pink",
+    "dusty rose",
+    "rose"
+   ]
+  },
+  "pink": {
+   "family": "pink",
+   "tone": "loud",
+   "aliases": [
+    "pink",
+    "hot pink",
+    "fuchsia",
+    "magenta",
+    "bubblegum pink"
+   ]
+  },
+  "lavender": {
+   "family": "purple",
+   "tone": "soft",
+   "aliases": [
+    "lavender",
+    "lilac",
+    "mauve"
+   ]
+  },
+  "purple": {
+   "family": "purple",
+   "tone": "loud",
+   "aliases": [
+    "purple",
+    "violet",
+    "eggplant"
+   ]
+  },
+  "mustard": {
+   "family": "yellow",
+   "tone": "soft",
+   "aliases": [
+    "mustard",
+    "butter yellow",
+    "pale yellow",
+    "gold"
+   ]
+  },
+  "yellow": {
+   "family": "yellow",
+   "tone": "loud",
+   "aliases": [
+    "yellow",
+    "bright yellow",
+    "lemon"
+   ]
+  },
+  "rust": {
+   "family": "orange",
+   "tone": "soft",
+   "aliases": [
+    "rust",
+    "terracotta",
+    "burnt orange",
+    "copper"
+   ]
+  },
+  "orange": {
+   "family": "orange",
+   "tone": "loud",
+   "aliases": [
+    "orange",
+    "bright orange",
+    "neon orange"
+   ]
+  }
+ },
+ "clash_pairs": [
+  [
+   "red",
+   "pink"
+  ],
+  [
+   "red",
+   "orange"
+  ],
+  [
+   "orange",
+   "pink"
+  ],
+  [
+   "red",
+   "green"
+  ],
+  [
+   "orange",
+   "purple"
+  ],
+  [
+   "purple",
+   "yellow"
+  ],
+  [
+   "teal",
+   "green"
+  ]
+ ],
+ "patterns": {
+  "striped": [
+   "striped",
+   "stripes",
+   "stripe",
+   "pinstripe",
+   "pinstriped",
+   "breton"
+  ],
+  "plaid": [
+   "plaid",
+   "tartan",
+   "checked",
+   "check",
+   "gingham",
+   "buffalo check",
+   "houndstooth",
+   "windowpane"
+  ],
+  "floral": [
+   "floral",
+   "flowers",
+   "flowered",
+   "botanical"
+  ],
+  "polka dot": [
+   "polka dot",
+   "polka dots",
+   "polka-dot",
+   "dotted",
+   "spotted"
+  ],
+  "graphic": [
+   "graphic",
+   "logo",
+   "printed",
+   "print",
+   "slogan"
+  ],
+  "animal print": [
+   "leopard",
+   "zebra",
+   "snake print",
+   "animal print",
+   "cheetah"
+  ],
+  "camo": [
+   "camo",
+   "camouflage"
+  ],
+  "tie-dye": [
+   "tie-dye",
+   "tie dye"
+  ],
+  "paisley": [
+   "paisley"
+  ],
+  "color-block": [
+   "color-block",
+   "colorblock",
+   "color block"
+  ],
+  "solid": [
+   "solid",
+   "plain"
+  ]
+ },
+ "wet_bad_words": [
+  "canvas",
+  "suede",
+  "mesh",
+  "satin",
+  "velvet",
+  "sandal",
+  "slides"
+ ]
+}

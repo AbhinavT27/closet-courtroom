@@ -1,0 +1,24 @@
+# name | type | color | pattern | formality | warmth | condition | last worn | fits
+white button-down | button-down | white | solid | 3 | 1 | good | |
+light blue dress shirt | dress shirt | light blue | solid | 4 | 1 | good | |
+burgundy crewneck sweater | sweater | burgundy | solid | 3 | 3 | good | |
+gray hoodie | hoodie | gray | solid | 1 | 3 | good | |
+red striped tee | t-shirt | red | striped | 2 | 1 | good | |
+navy blazer | blazer | navy | solid | 4 | 2 | good | |
+oatmeal cardigan | cardigan | oatmeal | solid | 3 | 2 | good | |
+black wool coat | wool coat | black | solid | 4 | 4 | good | |
+denim jacket | denim jacket | denim | solid | 2 | 2 | good | |
+lime windbreaker | windbreaker | lime | solid | 1 | 2 | good | |
+black joggers | joggers | black | solid | 1 | 3 | good | |
+band tee | graphic tee | black | graphic | 1 | 1 | good | |
+black t-shirt x3 | t-shirt | black | solid | 2 | 1 | good | |
+gray scarf | scarf | gray | solid | 3 | 1 | good | |
+navy tie | tie | navy | solid | 5 | 0 | good | |
+gray wool trousers | trousers | gray | solid | 4 | 2 | good | |
+black dress pants | trousers | black | solid | 4 | 2 | good | |
+dark wash jeans | jeans | denim | solid | 2 | 2 | good | |
+khaki chinos | chinos | khaki | solid | 3 | 2 | good | |
+plaid mini skirt | skirt | red | plaid | 2 | 1 | good | |
+black loafers | loafers | black | solid | 4 | 0 | good | |
+white sneakers | sneakers | white | solid | 2 | 0 | good | |
+red high-tops | sneakers | red | solid | 2 | 0 | good | |

@@ -1,0 +1,935 @@
+{
+ "event": {
+  "text": "career fair",
+  "label": "career fair",
+  "formality": 4,
+  "formality_name": "business",
+  "assumed": false,
+  "rules": []
+ },
+ "weather": {
+  "text": "52F windy",
+  "temp_f": 52,
+  "temp_given": "52F",
+  "conditions": [
+   "windy"
+  ],
+  "warmth_target": [
+   9,
+   11
+  ],
+  "assumed_temp": false
+ },
+ "today": "2026-12-23",
+ "inventory": [
+  {
+   "id": 0,
+   "name": "white button-down",
+   "type": "button-down",
+   "slot": "top",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 2,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit C",
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 1,
+   "name": "light blue dress shirt",
+   "type": "dress shirt",
+   "slot": "top",
+   "color": "light blue",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 3,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A"
+   ],
+   "usable": true
+  },
+  {
+   "id": 2,
+   "name": "burgundy crewneck sweater",
+   "type": "sweater",
+   "slot": "top",
+   "color": "burgundy",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 4,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 3,
+   "name": "gray hoodie",
+   "type": "hoodie",
+   "slot": "top",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 5,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 4,
+   "name": "red striped tee",
+   "type": "t-shirt",
+   "slot": "top",
+   "color": "red",
+   "pattern": "striped",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 6,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 5,
+   "name": "navy blazer",
+   "type": "blazer",
+   "slot": "mid",
+   "color": "navy",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 7,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 6,
+   "name": "oatmeal cardigan",
+   "type": "cardigan",
+   "slot": "mid",
+   "color": "cream",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 8,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 7,
+   "name": "black wool coat",
+   "type": "wool coat",
+   "slot": "outer",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 4,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 9,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C",
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 8,
+   "name": "denim jacket",
+   "type": "denim jacket",
+   "slot": "outer",
+   "color": "denim",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 10,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 9,
+   "name": "lime windbreaker",
+   "type": "windbreaker",
+   "slot": "outer",
+   "color": "green",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 11,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 10,
+   "name": "black joggers",
+   "type": "joggers",
+   "slot": "bottom",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 12,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 11,
+   "name": "band tee",
+   "type": "graphic tee",
+   "slot": "top",
+   "color": "black",
+   "pattern": "graphic",
+   "formality": 1,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 13,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 12,
+   "name": "black t-shirt #1",
+   "type": "t-shirt",
+   "slot": "top",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 14,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 13,
+   "name": "black t-shirt #2",
+   "type": "t-shirt",
+   "slot": "top",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 14,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 14,
+   "name": "black t-shirt #3",
+   "type": "t-shirt",
+   "slot": "top",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 14,
+   "verdict": "donate",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 15,
+   "name": "gray scarf",
+   "type": "scarf",
+   "slot": "accessory",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 15,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C",
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 16,
+   "name": "navy tie",
+   "type": "tie",
+   "slot": "accessory",
+   "color": "navy",
+   "pattern": "solid",
+   "formality": 5,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 16,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit C",
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 17,
+   "name": "gray wool trousers",
+   "type": "trousers",
+   "slot": "bottom",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 17,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 18,
+   "name": "black dress pants",
+   "type": "trousers",
+   "slot": "bottom",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 18,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B",
+    "Exhibit D"
+   ],
+   "usable": true
+  },
+  {
+   "id": 19,
+   "name": "dark wash jeans",
+   "type": "jeans",
+   "slot": "bottom",
+   "color": "denim",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 19,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 20,
+   "name": "khaki chinos",
+   "type": "chinos",
+   "slot": "bottom",
+   "color": "beige",
+   "pattern": "solid",
+   "formality": 3,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 20,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 21,
+   "name": "plaid mini skirt",
+   "type": "skirt",
+   "slot": "bottom",
+   "color": "red",
+   "pattern": "plaid",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 21,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  },
+  {
+   "id": 22,
+   "name": "black loafers",
+   "type": "loafers",
+   "slot": "shoes",
+   "color": "black",
+   "pattern": "solid",
+   "formality": 4,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 22,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B",
+    "Exhibit C"
+   ],
+   "usable": true
+  },
+  {
+   "id": 23,
+   "name": "white sneakers",
+   "type": "sneakers",
+   "slot": "shoes",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 23,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit D",
+    "Exhibit E"
+   ],
+   "usable": true
+  },
+  {
+   "id": 24,
+   "name": "red high-tops",
+   "type": "sneakers",
+   "slot": "shoes",
+   "color": "red",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "good",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 24,
+   "verdict": "keep",
+   "used_in": [],
+   "usable": true
+  }
+ ],
+ "outfits": [
+  {
+   "label": "Exhibit A",
+   "score": 100,
+   "items": [
+    "light blue dress shirt",
+    "gray wool trousers",
+    "navy blazer",
+    "black wool coat",
+    "black loafers"
+   ],
+   "extras": [
+    "gray scarf",
+    "navy tie"
+   ],
+   "slots": {
+    "top": "light blue dress shirt",
+    "bottom": "gray wool trousers",
+    "layer": "navy blazer",
+    "outer layer": "black wool coat",
+    "shoes": "black loafers"
+   },
+   "warmth_total": 9,
+   "formality_avg": 4.0,
+   "parts": {
+    "formality": 40,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "every piece is business level (4 of 5), right for a career fair",
+    "warmth 9 for 52F, windy (target 9-11): keep the black wool coat on outside",
+    "neutrals with one accent (light blue dress shirt)",
+    "the black wool coat blocks the wind"
+   ]
+  },
+  {
+   "label": "Exhibit B",
+   "score": 97,
+   "items": [
+    "burgundy crewneck sweater",
+    "black dress pants",
+    "black wool coat",
+    "black loafers"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "burgundy crewneck sweater",
+    "bottom": "black dress pants",
+    "outer layer": "black wool coat",
+    "shoes": "black loafers"
+   },
+   "warmth_total": 9,
+   "formality_avg": 3.7,
+   "parts": {
+    "formality": 37,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 3.7 of 5 for a career fair (target 4)",
+    "warmth 9 for 52F, windy (target 9-11): keep the black wool coat on outside",
+    "neutrals with one accent (burgundy crewneck sweater)",
+    "the black wool coat blocks the wind"
+   ]
+  },
+  {
+   "label": "Exhibit C",
+   "score": 92,
+   "items": [
+    "white button-down",
+    "khaki chinos",
+    "oatmeal cardigan",
+    "black wool coat",
+    "black loafers"
+   ],
+   "extras": [
+    "gray scarf",
+    "navy tie"
+   ],
+   "slots": {
+    "top": "white button-down",
+    "bottom": "khaki chinos",
+    "layer": "oatmeal cardigan",
+    "outer layer": "black wool coat",
+    "shoes": "black loafers"
+   },
+   "warmth_total": 9,
+   "formality_avg": 3.3,
+   "parts": {
+    "formality": 32,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 3.3 of 5 for a career fair (target 4)",
+    "warmth 9 for 52F, windy (target 9-11): keep the black wool coat on outside",
+    "all neutrals, nothing can clash",
+    "the black wool coat blocks the wind"
+   ]
+  },
+  {
+   "label": "Exhibit D",
+   "score": 82,
+   "items": [
+    "white button-down",
+    "black dress pants",
+    "navy blazer",
+    "black wool coat",
+    "white sneakers"
+   ],
+   "extras": [
+    "gray scarf",
+    "navy tie"
+   ],
+   "slots": {
+    "top": "white button-down",
+    "bottom": "black dress pants",
+    "layer": "navy blazer",
+    "outer layer": "black wool coat",
+    "shoes": "white sneakers"
+   },
+   "warmth_total": 9,
+   "formality_avg": 3.3,
+   "parts": {
+    "formality": 22,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 3.3 of 5 for a career fair (target 4); most casual piece: the white sneakers",
+    "warmth 9 for 52F, windy (target 9-11): keep the black wool coat on outside",
+    "all neutrals, nothing can clash",
+    "the black wool coat blocks the wind"
+   ]
+  },
+  {
+   "label": "Exhibit E",
+   "score": 80,
+   "items": [
+    "burgundy crewneck sweater",
+    "gray wool trousers",
+    "black wool coat",
+    "white sneakers"
+   ],
+   "extras": [
+    "gray scarf"
+   ],
+   "slots": {
+    "top": "burgundy crewneck sweater",
+    "bottom": "gray wool trousers",
+    "outer layer": "black wool coat",
+    "shoes": "white sneakers"
+   },
+   "warmth_total": 9,
+   "formality_avg": 3.1,
+   "parts": {
+    "formality": 20,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 3.1 of 5 for a career fair (target 4); most casual piece: the white sneakers",
+    "warmth 9 for 52F, windy (target 9-11): keep the black wool coat on outside",
+    "neutrals with one accent (burgundy crewneck sweater)",
+    "the black wool coat blocks the wind"
+   ]
+  }
+ ],
+ "fewer_reason": null,
+ "candidates_scored": 2664,
+ "verdicts": [
+  {
+   "item": "white button-down",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "light blue dress shirt",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "burgundy crewneck sweater",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray hoodie",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "red striped tee",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "navy blazer",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "oatmeal cardigan",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black wool coat",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "denim jacket",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "lime windbreaker",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black joggers",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "band tee",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black t-shirt #1",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black t-shirt #2",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black t-shirt #3",
+   "verdict": "donate",
+   "reasons": [
+    "duplicate: 3 alike (black t-shirt #1, black t-shirt #2, black t-shirt #3), keeping the best 2"
+   ],
+   "probation": false
+  },
+  {
+   "item": "gray scarf",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "navy tie",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray wool trousers",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black dress pants",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "dark wash jeans",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "khaki chinos",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "plaid mini skirt",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "black loafers",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "white sneakers",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "red high-tops",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  }
+ ],
+ "counts": {
+  "keep": 24,
+  "donate": 1,
+  "repair": 0,
+  "probation": 0
+ },
+ "missing_piece": {
+  "name": "black turtleneck",
+  "type": "turtleneck",
+  "color": "black",
+  "unlocks": 4,
+  "good_now": 7,
+  "good_with": 11,
+  "new_combinations": 63,
+  "general_unlocks": 703,
+  "rescues": [],
+  "rescues_ids": [],
+  "replaces": [],
+  "price_band": "$20-50",
+  "price_note": "rough new-retail band, not a live price: check current prices, and thrift or resale first",
+  "why": "adds 4 new career fair outfits scoring 75+ that don't repeat each other",
+  "runner_up": {
+   "name": "beige trench coat",
+   "unlocks": 3
+  }
+ },
+ "notes": [],
+ "rules": {
+  "good": 75,
+  "min_score": 50,
+  "max_shared": 2,
+  "stale_months": 12
+ }
+}

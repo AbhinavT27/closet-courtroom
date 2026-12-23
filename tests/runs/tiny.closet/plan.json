@@ -1,0 +1,233 @@
+{
+ "event": {
+  "text": "first date, dinner",
+  "label": "first date",
+  "formality": 3,
+  "formality_name": "smart casual",
+  "assumed": false,
+  "rules": []
+ },
+ "weather": {
+  "text": "68F",
+  "temp_f": 68,
+  "temp_given": "68F",
+  "conditions": [],
+  "warmth_target": [
+   4,
+   6
+  ],
+  "assumed_temp": false
+ },
+ "today": "2026-12-23",
+ "inventory": [
+  {
+   "id": 0,
+   "name": "white t-shirt",
+   "type": "t-shirt",
+   "slot": "top",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 1,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 1,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A"
+   ],
+   "usable": true
+  },
+  {
+   "id": 1,
+   "name": "dark wash jeans",
+   "type": "jeans",
+   "slot": "bottom",
+   "color": "denim",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 2,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 2,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B"
+   ],
+   "usable": true
+  },
+  {
+   "id": 2,
+   "name": "gray hoodie",
+   "type": "hoodie",
+   "slot": "top",
+   "color": "gray",
+   "pattern": "solid",
+   "formality": 1,
+   "warmth": 3,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 3,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit B"
+   ],
+   "usable": true
+  },
+  {
+   "id": 3,
+   "name": "white sneakers",
+   "type": "sneakers",
+   "slot": "shoes",
+   "color": "white",
+   "pattern": "solid",
+   "formality": 2,
+   "warmth": 0,
+   "condition": "good",
+   "condition_note": "",
+   "months_since_worn": null,
+   "never_worn": false,
+   "fits": "unknown",
+   "uncertain": [],
+   "line": 4,
+   "verdict": "keep",
+   "used_in": [
+    "Exhibit A",
+    "Exhibit B"
+   ],
+   "usable": true
+  }
+ ],
+ "outfits": [
+  {
+   "label": "Exhibit A",
+   "score": 82,
+   "items": [
+    "white t-shirt",
+    "dark wash jeans",
+    "white sneakers"
+   ],
+   "extras": [],
+   "slots": {
+    "top": "white t-shirt",
+    "bottom": "dark wash jeans",
+    "shoes": "white sneakers"
+   },
+   "warmth_total": 3,
+   "formality_avg": 2.0,
+   "parts": {
+    "formality": 28,
+    "warmth": 19,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 2 of 5 for a first date (target 3)",
+    "warmth 3 for 68F (target 4-6): you'll be cold",
+    "all neutrals, nothing can clash"
+   ]
+  },
+  {
+   "label": "Exhibit B",
+   "score": 74,
+   "items": [
+    "gray hoodie",
+    "dark wash jeans",
+    "white sneakers"
+   ],
+   "extras": [],
+   "slots": {
+    "top": "gray hoodie",
+    "bottom": "dark wash jeans",
+    "shoes": "white sneakers"
+   },
+   "warmth_total": 5,
+   "formality_avg": 1.7,
+   "parts": {
+    "formality": 14,
+    "warmth": 25,
+    "color": 25,
+    "weather": 10
+   },
+   "reasons": [
+    "formality averages 1.7 of 5 for a first date (target 3); most casual piece: the gray hoodie",
+    "warmth 5 for 68F (target 4-6)",
+    "all neutrals, nothing can clash"
+   ]
+  }
+ ],
+ "fewer_reason": "only 2 outfits without repeating more than 2 pieces",
+ "candidates_scored": 3,
+ "verdicts": [
+  {
+   "item": "white t-shirt",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "dark wash jeans",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "gray hoodie",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  },
+  {
+   "item": "white sneakers",
+   "verdict": "keep",
+   "reasons": [],
+   "probation": false
+  }
+ ],
+ "counts": {
+  "keep": 4,
+  "donate": 0,
+  "repair": 0,
+  "probation": 0
+ },
+ "missing_piece": {
+  "name": "khaki chinos",
+  "type": "chinos",
+  "color": "beige",
+  "unlocks": 2,
+  "good_now": 1,
+  "good_with": 3,
+  "new_combinations": 3,
+  "general_unlocks": 6,
+  "rescues": [],
+  "rescues_ids": [],
+  "replaces": [],
+  "price_band": "$20-50",
+  "price_note": "rough new-retail band, not a live price: check current prices, and thrift or resale first",
+  "why": "adds 2 new first date outfits scoring 75+ that don't repeat each other",
+  "runner_up": {
+   "name": "black trousers",
+   "unlocks": 2
+  }
+ },
+ "notes": [],
+ "rules": {
+  "good": 75,
+  "min_score": 50,
+  "max_shared": 2,
+  "stale_months": 12
+ }
+}
