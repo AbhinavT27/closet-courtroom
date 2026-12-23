@@ -54,6 +54,7 @@ here's my closet. career fair friday, 52 and windy. i have nothing to wear
 - **🗂️ Keep / donate / repair:** doesn't fit → donate; worn out → textile recycling; small damage → repair; three of the same basic → keep the best two; not worn in a year → donate, unless it's formalwear or it made today's outfits (then it's on probation).
 - **🧩 The missing piece:** the one staple that adds the most new outfits, with a rough price band (check current prices; thrift first). It only suggests kinds of clothes you already wear.
 - **📝 Court notes:** what it couldn't see or had to assume.
+- **📎 A printable checklist** (`.closet/checklist.md`): every outfit piece as a tick box, the keep / donate / repair list and the missing piece, to keep by the closet.
 
 ## Examples
 
@@ -69,7 +70,7 @@ Full, unedited outputs from real test runs are in [`tests/runs/`](tests/runs).
 ## The numbers are checked
 
 ```bash
-python3 scripts/closet.py --demo          # judge the sample closet, writes .closet/plan.json
+python3 scripts/closet.py --demo          # judge the sample closet, writes .closet/plan.json + .closet/checklist.md
 python3 scripts/check_closet.py tests/runs/demo.md --plan tests/runs/demo.closet/plan.json
 ```
 

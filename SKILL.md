@@ -67,6 +67,8 @@ The plan's `missing_piece`: its name, how many new outfits it adds (and now → 
 ### 📝 Court notes
 What the court couldn't see or assumed: every `[?]` item, anything likely out of frame (shoes, a bin, the laundry), and the plan's `notes` (no event, no temperature, no shoes, rough "last worn" dates). Two to five short bullets.
 
+End the reply with one line naming the export the script saved: `📎 Saved: .closet/checklist.md (a printable checklist: every outfit piece as a tick box, the keep / donate / repair list, the missing piece)`.
+
 If a shell is available, check the reply before showing it:
 
 ```bash

@@ -318,6 +318,99 @@ class TestChecker(unittest.TestCase):
         self.assertEqual(check_closet.check(fixed, p), [])
 
 
+FOOTWEAR_INV = """white t-shirt
+navy t-shirt
+khaki shorts
+dark wash jeans
+black slides
+brown sandals
+white sneakers
+black flip-flops
+tan clogs
+black boots
+two pairs of slides
+a pair of gray loafers
+black slide
+tan boot
+brown sandal
+red heel
+nude flats
+black mules
+house slippers
+"""
+
+
+class TestFootwear(unittest.TestCase):
+    """Bug fix: slides, sandals and friends are shoes, said in the singular too, and a pair of each is not a duplicate."""
+
+    def test_footwear_words_are_shoes(self):
+        for w in ["slides", "slide", "shower slides", "sandals", "sandal", "sneakers", "sneaker", "boots", "boot", "loafers",
+                  "loafer", "flats", "ballet flat", "heels", "heel", "flip-flops", "flip-flop", "flip flops", "flip flop", "clogs",
+                  "clog", "mules", "mule", "slippers", "chelsea boot", "snow boot"]:
+            t = closet.find_type(w)
+            self.assertIsNotNone(t, w)
+            self.assertEqual(closet.G["types"][t]["slot"], "shoes", w)
+
+    def test_inventory_counts_pairs_and_singulars(self):
+        items, notes = closet.parse_inventory(FOOTWEAR_INV, TODAY)
+        names = [i["name"] for i in items]
+        self.assertIn("slides #1", names)
+        self.assertIn("slides #2", names)  # "two pairs of slides" is two items, not one
+        self.assertIn("gray loafers", names)  # "a pair of" isn't part of the name
+        for n in ("black slide", "tan boot", "brown sandal", "red heel", "house slippers"):
+            self.assertEqual(by_name({"inventory": items}, n)["slot"], "shoes", n)
+        self.assertFalse(any("Couldn't tell" in x or "Skipped" in x for x in notes), notes)
+        self.assertEqual(len(items), 20)
+
+    def test_slides_and_flip_flops_are_not_duplicates(self):
+        p = closet.judge(FOOTWEAR_INV, "beach day", "85F sunny", TODAY)
+        self.assertEqual(verdict(p, "black flip-flops")["verdict"], "keep")
+        self.assertEqual(verdict(p, "black slides")["verdict"], "keep")
+        # two of the very same thing still count as duplicates
+        p2 = closet.judge("white t-shirt\nkhaki shorts\nblack slides x2\nblack flip-flops\n", "beach day", "85F sunny", TODAY)
+        self.assertEqual(sorted(verdict(p2, n)["verdict"] for n in ("black slides #1", "black slides #2")), ["donate", "keep"])
+        self.assertEqual(verdict(p2, "black flip-flops")["verdict"], "keep")
+
+    def test_checker_does_not_flag_footwear(self):
+        p = closet.judge(FOOTWEAR_INV, "beach day", "85F sunny", TODAY)
+        for txt in ["Wear the slides to the beach.", "Your sandals and flip-flops are fine.", "The clogs, mules, boots and sneakers.",
+                    "**black slides**: Keep.", "**Slides**: Keep.", "Bring the house slippers.", "the flats or the heels",
+                    "Loafers or slides; skip the rain boots."]:
+            self.assertEqual(check_closet.invented_items(txt, p), [], txt)
+        self.assertTrue(check_closet.invented_items("Add the green sandals.", p))  # a color they don't own is still caught
+
+
+class TestChecklistExport(unittest.TestCase):
+    def test_demo_writes_checklist(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "closet.py"), "--demo"], cwd=d, capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip().splitlines()[-1], "Export: .closet/checklist.md")
+            plan = json.loads((Path(d) / ".closet" / "plan.json").read_text())
+            md = (Path(d) / ".closet" / "checklist.md").read_text(encoding="utf-8")
+        boxes = [l[6:] for l in md.splitlines() if l.startswith("- [ ] ")]
+        for o in plan["outfits"]:
+            self.assertIn(f"### {o['label']} ({o['score']}/100)", md)
+            for n in o["items"]:
+                self.assertIn(n, boxes)
+        for v in plan["verdicts"]:
+            self.assertTrue(any(b == v["item"] or b.startswith(v["item"] + ":") for b in boxes), v["item"])
+        self.assertTrue(any(b.startswith(plan["missing_piece"]["name"] + ":") for b in boxes))
+        self.assertIn("check current prices", md)
+        n_items = sum(len(o["items"]) + len(o["extras"]) for o in plan["outfits"])
+        self.assertEqual(len(boxes), n_items + len(plan["verdicts"]) + 1)
+
+    def test_fewer_outfits_heading(self):
+        p = closet.judge((S / "tiny-closet-inventory.txt").read_text(), "first date", "68F", TODAY)
+        md = closet.checklist_md(p)
+        self.assertIn(f"## {closet.COUNT_WORD[len(p['outfits'])]}", md)
+        self.assertIn("Fewer than 5:", md)
+
+    def test_checker_allows_saved_line(self):
+        self.assertEqual(check_closet.check(GOOD + "\n📎 Saved: .closet/checklist.md (printable checklist: 5 outfits, the keep/donate/repair list, the missing piece)\n",
+                                            demo_plan()), [])
+
+
 class TestRecordedRuns(unittest.TestCase):
     def test_every_recorded_run_passes_checker(self):
         for r in sorted((ROOT / "tests" / "runs").glob("*.md")):

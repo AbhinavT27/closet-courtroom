@@ -81,7 +81,23 @@ def _table(entries):
     return rows
 
 
-TYPE_TABLE = _table([(k, v["aliases"] + [k]) for k, v in G["types"].items()])
+# Footwear said in the singular or by a common nickname ("a black slide", "tan boot", "clog") is still shoes. Kept here, not in
+# garments.json, so the reply checker doesn't start treating words like "boot" or "heel" in ordinary sentences as garments.
+FOOTWEAR_EXTRA = {
+    "sandals": ["sandal", "slide", "pool slide", "shower slide", "flip-flop", "flip flop", "thong sandal", "slipper", "house slipper"],
+    "sneakers": ["trainer", "tennis shoe", "high-top", "high top", "low-top", "slip-on", "slip on"],
+    "running shoes": ["running shoe", "gym shoe", "athletic shoe"],
+    "loafers": ["penny loafer", "boat shoe"],
+    "dress shoes": ["dress shoe", "oxford shoe", "brogue", "derby shoe", "monk strap"],
+    "ankle boots": ["ankle boot", "chelsea boot", "bootie", "chukka boot", "chukka", "desert boot"],
+    "boots": ["boot", "combat boot", "work boot", "knee boot", "knee-high boot", "cowboy boot"],
+    "rain boots": ["rain boot", "snow boot", "hiking boot", "duck boot", "wellie", "welly"],
+    "flats": ["ballet flat", "espadrille"],
+    "heels": ["heel", "pump", "kitten heel", "block heel", "stiletto", "wedge", "slingback"],
+    "mules": ["mule", "clog"],
+    "shoes": ["shoe"],
+}
+TYPE_TABLE = _table([(k, v["aliases"] + [k] + FOOTWEAR_EXTRA.get(k, [])) for k, v in G["types"].items()])
 COLOR_TABLE = _table([(k, v["aliases"] + [k] + (["khakis"] if k == "beige" else [])) for k, v in G["colors"].items()])
 PATTERN_TABLE = _table([(k, v) for k, v in G["patterns"].items()])
 
@@ -99,6 +115,20 @@ def find_type(text):
     if not ms:
         return None
     return max(ms, key=lambda m: (m[1], m[1] - m[0]))[2]
+
+
+def shoe_word(text):
+    """The footwear word itself, normalized: 'shower slide' -> 'slides', 'flip flop' -> 'flip-flops'. Slides and flip-flops are
+    both 'sandals' to the scorer, but a pair of each is not a duplicate."""
+    t = text.lower()
+    found = [(m.end(), m.end() - m.start(), v) for rx, canon, v in TYPE_TABLE if G["types"][canon]["slot"] == "shoes" for m in rx.finditer(t)]
+    if not found:
+        return None
+    alias = max(found)[2]
+    if "flip" in alias:
+        return "flip-flops"
+    w = alias.split()[-1]
+    return w if w.endswith("s") else w + "s"
 
 
 def find_colors(text):
@@ -329,6 +359,8 @@ def singular(name):
     return name
 
 
+PAIRS_OF = re.compile(r"^\s*(?:(\d{1,2}|a|an|one|two|three|four|five|six|seven|eight|nine|ten)\s+)?pairs?\s+of\s+", re.I)
+WORD_QTY = re.compile(r"^\s*(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s+(?=[a-z])", re.I)
 PROSE_LEAD = re.compile(r"^\s*(?:(?:and|also|plus|i have|i've got|i got|there's|there are|my|some|a|an|the|pair of|pairs of)\s+)+", re.I)
 
 
@@ -379,6 +411,16 @@ def parse_inventory(text, today=None):
         for paren in re.findall(r"\(([^)]*)\)", name_raw):
             extras += [p.strip() for p in re.split(r",|;", paren) if p.strip()]
         name = re.sub(r"\([^)]*\)", " ", name_raw)
+        pair_qty = None
+        m = PAIRS_OF.match(name)
+        if m:  # "two pairs of slides", "a pair of sandals", "2 pairs of boots": count the pairs, keep the shoe name
+            n_ = m.group(1)
+            pair_qty = 1 if not n_ else int(n_) if n_.isdigit() else NUMWORD[n_.lower()]
+            name = name[m.end():]
+        elif header is None:
+            m = WORD_QTY.match(name)
+            if m and find_type(name[m.end():]):  # "two white t-shirts" on its own line
+                pair_qty, name = NUMWORD[m.group(1).lower()], singular(name[m.end():].strip())
         qty = 1
         m = re.search(r"(?:^|\s)[x\u00d7]\s?(\d{1,2})\b|\b(\d{1,2})\s?[x\u00d7](?=\s|$)", name)
         if m:
@@ -388,6 +430,8 @@ def parse_inventory(text, today=None):
             m = re.match(r"^\s*(\d{1,2})\s+(?=[a-z])", name, re.I)
             if m and header is None:
                 qty, name = int(m.group(1)), name[m.end():]
+        if pair_qty and qty == 1:
+            qty = pair_qty
         for ex in [e for e in extras if re.fullmatch(r"[x\u00d7]\s?\d{1,2}|\d{1,2}\s?[x\u00d7]", e.strip().lower())]:
             qty = int(re.search(r"\d+", ex).group(0))
             extras.remove(ex)
@@ -806,8 +850,9 @@ def verdicts(items, usable, chosen_ids, missing):
     for it in items:
         if it["id"] in out or not it["slot"]:
             continue
-        groups.setdefault((it["type"], it["color_family"], it["pattern"]), []).append(it)
-    for (t, fam, pat), grp in groups.items():
+        style = shoe_word(it["name"]) if it["slot"] == "shoes" else None
+        groups.setdefault((it["type"], it["color_family"], it["pattern"], style), []).append(it)
+    for (t, fam, pat, _style), grp in groups.items():
         limit = KEEP_LIMIT.get(grp[0]["slot"], 1)
         if len(grp) <= limit or fam == "unknown":
             continue
@@ -1053,6 +1098,46 @@ def digest(d):
     return "\n".join(lines)
 
 
+COUNT_WORD = {1: "One outfit", 2: "Two outfits", 3: "Three outfits", 4: "Four outfits", 5: "Five outfits"}
+
+
+def checklist_md(d):
+    """A printable checklist: the outfits (one box per piece), the keep / donate / repair list and the missing piece."""
+    e, w = d["event"], d["weather"]
+    wline = (f"{w['temp_f']}F" + (", " + ", ".join(w["conditions"]) if w["conditions"] else "")) if w["temp_f"] is not None else "no temperature given"
+    out = ["# Closet Courtroom checklist", "",
+           f"Event: {e['label']} ({e['formality_name']}, formality {e['formality']} of 5) \u00b7 Weather: {wline} \u00b7 Ruled on {d['today']}", ""]
+    outs = d["outfits"]
+    out.append(f"## {COUNT_WORD.get(len(outs), 'No outfits')}")
+    if d["fewer_reason"]:
+        out.append(f"Fewer than 5: {d['fewer_reason']}.")
+    out.append("")
+    for o in outs:
+        out.append(f"### {o['label']} ({o['score']}/100)")
+        out += [f"- [ ] {n}" for n in o["items"]] + [f"- [ ] {n} (extra)" for n in o["extras"]]
+        out.append("")
+    vs = d["verdicts"]
+    out += ["## Keep / donate / repair", ""]
+    groups = [("Donate", [v for v in vs if v["verdict"] == "donate"]), ("Repair", [v for v in vs if v["verdict"] == "repair"]),
+              ("Keep, on probation", [v for v in vs if v["verdict"] == "keep" and v["probation"]]),
+              ("Keep", [v for v in vs if v["verdict"] == "keep" and not v["probation"]])]
+    for title, rows in groups:
+        if not rows:
+            continue
+        out.append(f"### {title} ({len(rows)})")
+        out += [f"- [ ] {v['item']}" + (f": {'; '.join(v['reasons'])}" if v["reasons"] else "") for v in rows]
+        out.append("")
+    mp = d["missing_piece"]
+    out += ["## The missing piece", ""]
+    if mp:
+        out.append(f"- [ ] {mp['name']}: adds {mp['unlocks']} new outfits scoring {GOOD}+ ({mp['good_now']} now, {mp['good_with']} with it). "
+                   f"Rough {mp['price_band']} band, not a live price: check current prices, and thrift or resale first.")
+    else:
+        out.append("- Nothing to add: the court found no single piece that adds new outfits.")
+    out += ["", "_The court rules on clothes, never bodies._", ""]
+    return "\n".join(out)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--inventory", help="inventory text file ('-' for stdin)")
@@ -1081,8 +1166,11 @@ def main(argv=None):
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
+    export = out.parent / "checklist.md"
+    export.write_text(checklist_md(d), encoding="utf-8")
     print(digest(d))
     print(f"Saved {out}")
+    print(f"Export: {export}")
     return 0
 
 
